@@ -1,4 +1,4 @@
-# API
+# Login API
 
 ## login
 > **POST** http://localhost:8088/api/v2/auth/join
